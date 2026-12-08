@@ -1,0 +1,31 @@
+Model 1:
+SmolLM2-1.7B-Instruct
+
+1. Creator: HuggingFaceTB team
+2. Parameters: 135M, 360M, and 1.7B parameters
+3. Generative: Language model
+4. Context length: 8192 tokens
+5. Suitable for local execution: Yes, for 16GB CPU
+6. Recommended hardware from model card: CPU device
+
+
+Model 2:
+Llama-3.1-8B-Instruct
+
+1. Creator: Meta
+2. Parameters: 3.1-8B
+3. Generative: Text Generation
+4. Context length: 128k
+5. Suitable for local execution: Yes
+6. Recommended hardware from model card: GPU
+
+
+Model 3:
+Qwen2.5-72B
+
+1. Creator: Qwen
+2. Parameters: 73B params
+3. Generative: Text Generation
+4. Context length: 128K
+5. Suitable for local execution: Yes
+6. Recommended hardware from model card: GPU

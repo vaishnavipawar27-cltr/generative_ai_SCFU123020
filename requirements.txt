@@ -1,0 +1,7 @@
+transformers
+regex==2024.11.6
+python-dotenv
+groq
+langchain
+python-dotenv
+openai
